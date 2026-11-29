@@ -1,0 +1,6 @@
+RadView - Advanced Medical Imaging Workstation
+Developed by Abdelrahman Osama (عبدالرحمن أسامة)
+
+RadView is an independent software project. It is not affiliated with, certified by or endorsed by Siemens Healthineers or any other vendor.
+Third-party open-source libraries: see THIRD_PARTY_LICENSES.txt
+Real sample images: The Cancer Imaging Archive (TCIA), see DATA_SOURCES.md. Clark K, et al. J Digit Imaging 26(6):1045-1057, 2013. https://doi.org/10.1007/s10278-013-9622-7

@@ -1,0 +1,45 @@
+{
+  "name": "radview",
+  "private": true,
+  "version": "1.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "start": "node serve.mjs",
+    "licenses": "node scripts/gen-licenses.mjs"
+  },
+  "dependencies": {
+    "@cornerstonejs/core": "^5.22.1",
+    "@cornerstonejs/dicom-image-loader": "^5.22.1",
+    "@cornerstonejs/metadata": "^5.22.1",
+    "@cornerstonejs/tools": "^5.22.1",
+    "@cornerstonejs/utils": "^5.22.1",
+    "@kitware/vtk.js": "^36.4.1",
+    "@types/d3-array": "^3.2.1",
+    "@types/d3-interpolate": "^3.0.4",
+    "d3-array": "^3.2.4",
+    "d3-interpolate": "^3.0.1",
+    "dicom-parser": "^1.8.21",
+    "events": "^3.3.0",
+    "gl-matrix": "^3.4.3",
+    "jspdf": "^4.2.1",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.83.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  },
+  "description": "RadView - independent browser-based CT viewing and post-processing workstation (research/education, not for clinical diagnosis).",
+  "author": "Abdelrahman Osama"
+}
